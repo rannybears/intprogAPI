@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>User Table</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+            color: #1565c0;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #1565c0;
+            color: white;
+            padding: 14px;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        td {
+            padding: 14px;
+            border-bottom: 1px solid #eee;
+            color: #333;
+        }
+
+        tr:hover {
+            background-color: #f5faff;
+            transition: 0.3s;
+        }
+
+        /* subtle row animation */
+        tbody tr {
+            transition: transform 0.2s ease;
+        }
+
+        tbody tr:hover {
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>User Directory</h2>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+
+            <tbody id="table">
+            </tbody>
+        </table>
+    </div>
+
+    <script src="async.js"></script>
+
+</body>
+</html>
